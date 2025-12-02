@@ -5,3 +5,7 @@ pypdf
 chromadb
 pytest
 langchain-ollama
+langchain-ollama
+langchain-pinecone
+pinecone
+langchain-community
