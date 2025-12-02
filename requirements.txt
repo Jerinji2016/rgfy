@@ -1,11 +1,12 @@
+# Core Langchain
 langchain
 langchain-openai
-python-dotenv
-pypdf
-chromadb
-pytest
-langchain-ollama
 langchain-ollama
 langchain-pinecone
+
+# Utils
+python-dotenv
+pypdf
+pytest
+
 pinecone
-langchain-community
