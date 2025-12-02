@@ -20,21 +20,10 @@ def ingest_policies():
         file_path = os.path.join(POLICIES_DIR, pdf_file)
         print(f"Processing {file_path}...")
         
-        try:
-            chunks = processor.process_pdf(file_path)
-            
-            # Batching to avoid overloading Ollama
-            batch_size = 10
-            for i in range(0, len(chunks), batch_size):
-                batch = chunks[i:i + batch_size]
-                vector_store_manager.add_documents(batch)
-                import time
-                time.sleep(1) # Small delay between batches
-                
-            total_docs += len(chunks)
-            print(f"  -> Added {len(chunks)} chunks.")
-        except Exception as e:
-            print(f"  -> Error processing {pdf_file}: {e}")
+        chunks = processor.process_pdf(file_path)
+        vector_store_manager.add_documents(chunks)
+        total_docs += len(chunks)
+        print(f"  -> Added {len(chunks)} chunks.")
 
     print(f"Ingestion complete. Total chunks added: {total_docs}")
 

@@ -3,6 +3,7 @@ langchain
 langchain-openai
 langchain-ollama
 langchain-pinecone
+langchain_community
 
 # Utils
 python-dotenv

@@ -1,10 +1,10 @@
-import os
 from typing import List
-from langchain_pinecone import PineconeVectorStore
 from langchain_core.documents import Document
+from langchain_pinecone import PineconeVectorStore
 from langchain_openai import OpenAIEmbeddings
 from langchain_ollama import OllamaEmbeddings
-from src.config import PINECONE_INDEX_NAME, LLM_PROVIDER, OPENAI_API_KEY, OLLAMA_BASE_URL, OLLAMA_EMBEDDING_MODEL
+from src.config import PINECONE_INDEX_NAME
+from src.config import LLM_PROVIDER, OPENAI_API_KEY, OLLAMA_BASE_URL, OLLAMA_EMBEDDING_MODEL
 
 class VectorStoreManager:
     def __init__(self):

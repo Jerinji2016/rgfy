@@ -19,4 +19,4 @@ POLICIES_DIR = os.path.join(os.path.dirname(os.path.dirname(__file__)), "policie
 
 # Pinecone Config
 PINECONE_API_KEY = os.getenv("PINECONE_API_KEY")
-PINECONE_INDEX_NAME = os.getenv("PINECONE_INDEX_NAME", "rgfy-index")
+PINECONE_INDEX_NAME = os.getenv("PINECONE_INDEX_NAME", "default")
